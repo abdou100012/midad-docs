@@ -17,6 +17,19 @@
 | `لغة - …` | `لغة - عربي` | اللغة |
 | `رخصة - …` | `رخصة - شخصية` أو `رخصة - تجارية` | الرخصة |
 
+### وسوم جاهزة للنسخ
+انسخ المجموعة الأقرب لمنتجك وغيّر الأرقام فقط. أنشئ كل وسم مرة واحدة، ثم اختره من القائمة في باقي المنتجات.
+
+| نوع المنتج | الوسوم |
+|---|---|
+| مخطط PDF للطباعة | `صيغة - PDF` · `صفحات - 98` · `حجم - 2 ميجا` · `لغة - عربي` · `رخصة - شخصية` |
+| جدول ميزانية Excel | `صيغة - XLSX` · `برنامج - Excel` · `برنامج - Google Sheets` · `لغة - عربي` · `رخصة - شخصية` |
+| قالب Canva | `صيغة - Canva` · `برنامج - Canva` · `صفحات - 30` · `رخصة - تجارية` |
+| صفحة Notion | `صيغة - Notion` · `برنامج - Notion` · `لغة - عربي` · `رخصة - شخصية` |
+| كتاب إلكتروني | `صيغة - PDF` · `صيغة - EPUB` · `صفحات - 120` · `لغة - عربي` · `رخصة - شخصية` |
+| ملفات تصميم | `صيغة - PSD` · `صيغة - PNG` · `برنامج - Photoshop` · `حجم - 150 ميجا` · `رخصة - تجارية` |
+| أوراق عمل للأطفال | `صيغة - PDF` · `صفحات - 40` · `لغة - عربي` · `رخصة - شخصية` |
+
 - **زر العيّنة المجانية:** ضع في وصف المنتج رابطاً نصّه يحوي كلمة «عينة» أو «نموذج» (مثل: «حمّل عينة مجانية»)، فيظهر زراً داخل اللوحة.
 - خانة الوسوم في سلة لا تقبل النقطتين «:» ولا الفاصلة «،» ولا التنوين، لذلك اكتب `جدا` وليس «جداً».
 - تعمل الإنجليزية أيضاً: `format - PDF`، `pages - 120`، `size - 25 MB`، `software - Canva`، `language - Arabic`، `license - commercial`.
@@ -66,6 +79,8 @@
 
 **What you get (product page):** a panel that answers a buyer's questions before paying: file formats as coloured folder tabs, page count, size, the programs that open it, language and licence. Digital products also get an "instant download" mark and three steps that explain delivery. It is built from product tags, one fact per tag, written with a dash:
 `format - PDF`, `pages - 120`, `size - 25 MB`, `software - Canva`, `language - Arabic`, `license - commercial` (Arabic: `صيغة - PDF`, `صفحات - 120`, `حجم - 25 ميجا`, `برنامج - Canva`, `لغة - عربي`, `رخصة - تجارية`).
+
+**Ready tag sets** (copy, change the numbers): planner `format - PDF`, `pages - 98`, `language - Arabic`, `license - personal`; Excel budget `format - XLSX`, `software - Excel`, `software - Google Sheets`; Canva template `format - Canva`, `software - Canva`, `license - commercial`; Notion page `format - Notion`, `software - Notion`; e-book `format - PDF`, `format - EPUB`, `pages - 120`; design files `format - PSD`, `format - PNG`, `software - Photoshop`, `size - 150 MB`, `license - commercial`.
 
 A link in the description whose text contains "sample" or «عينة» becomes a free-sample button. Salla's tag field rejects `:`, `,` and Arabic tanween. These tags are hidden from the normal tag list; turn the panel off store-wide under theme settings → digital files.
 
