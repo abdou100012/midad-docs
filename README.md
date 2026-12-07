@@ -41,13 +41,21 @@
 ## ٥. كيف يصلك الملف
 من 2 إلى 4 خطوات مرقمة (مثلاً: ادفع، يصلك الرابط فوراً، حمّل واطبع) مع ملاحظة اختيارية مميزة. إن تركتها فارغة تظهر ثلاث خطوات جاهزة.
 
-## ٦. عن صانع الملفات
+## ٦. وفّر مع الحزمة
+قسم يعرض حزمة ملفات بجانب ما تحتويه: كل ملف بسعره المنفرد، ثم المجموع مشطوبا، ثم سعر الحزمة وكم يوفّر العميل (بالريال وبالنسبة).
+- أنشئ منتجا للحزمة نفسها (مثلا «حزمة التنظيم»)، ثم اختره في القسم، واختر الملفات التي تحتويها (حتى 6).
+- الأسعار تُقرأ من المتجر مباشرة، فإذا غيّرت سعرا يتغير المجموع وحده. إذا لم تكن الحزمة أرخص، لا يظهر سطر التوفير.
+
+## ٧. تبويبات الصيغة في صفحات التصنيفات
+فوق قائمة المنتجات في التصنيفات والبحث والتخفيضات يظهر تبويب لكل صيغة موجودة (PDF، XLSX، Canva…)، فيختار العميل الصيغة التي يستخدمها فقط. يظهر تلقائيا عندما يكون في القائمة صيغتان أو أكثر، من وسوم «صيغة - …». لإخفائه: إعدادات الثيم ← «إعدادات الملفات الرقمية».
+
+## ٨. عن صانع الملفات
 صورة بجانب نص قصير موقّع عن صاحب المتجر. اترك سطراً فارغاً بين الفقرات.
 
-## ٧. الصفحة الرئيسية الجاهزة
+## ٩. الصفحة الرئيسية الجاهزة
 بعد التثبيت: الواجهة، تسوق حسب نوع الملف، منتجات مميزة، كيف يصلك الملف، صور مربعة لأقسامك، عن صانع الملفات، وآراء العملاء. الصور والنصوص أمثلة؛ استبدلها من محرر الثيم.
 
-## ٨. الصور والألوان
+## ١٠. الصور والألوان
 - صور المنتجات: صفحات طولية من داخل الملف (مثلاً 1200×1600)، الغلاف أولاً.
 - لون المتجر يبقى لون الأزرار والروابط، وخط المتجر يبقى لخط النصوص. العناوين بخط Reem Kufi.
 - هوية الثيم: ورق دفتر بارد، حبر أزرق داكن، أحمر الهامش لأسعار التخفيض، وأصفر قلم التحديد لـ«تحميل فوري» فقط.
@@ -68,6 +76,10 @@ A link in the description whose text contains "sample" or «عينة» becomes a
 **Shop by file type:** folders with coloured tabs (PDF, spreadsheets, Canva, Notion…), each linked to a category, tag or page.
 
 **How your files reach you:** 2–4 numbered steps plus an optional highlighted note; three ready steps if left empty.
+
+**Save with the bundle:** a bundle product beside the files it contains: each file at its own price, the total crossed out, the bundle price and the saving. Pick the bundle product and up to 6 files; prices come from the store, and no saving shows if the bundle isn't cheaper.
+
+**File-format tabs:** on category, search and offers pages, one tab per format in the listing (PDF, XLSX, Canva…) so shoppers see only the format they use. Automatic from `format - …` tags when there are two formats or more.
 
 **About the maker:** a photo beside a short signed text.
 
